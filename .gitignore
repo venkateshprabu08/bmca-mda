@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# large outputs, recreated by train.py
+results/best_model.pth
+results/predicted_scores_full.csv
+# raw downloads for preprocessing (HMDB, MeSH)
+raw/

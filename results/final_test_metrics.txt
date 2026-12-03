@@ -1,0 +1,12 @@
+GMCF-MDA v2 Final Test (Optimal Threshold)
+=======================================================
+  AUC           : 0.98279
+  AUPR          : 0.98369
+  Accuracy      : 0.93774
+  F1            : 0.93788
+  Recall        : 0.93943
+  Precision     : 0.93633
+  Specificity   : 0.93605
+  MCC           : 0.87549
+  Threshold     : 0.5182
+  TP=853  TN=849  FP=58  FN=55

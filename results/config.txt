@@ -1,0 +1,32 @@
+GMCF-MDA v2 Configuration
+==================================================
+data_dir: ../data-1/
+category_csv: ../GCMDA-v1 copy/data/metadis/disease_category.csv
+result_dir: results/
+test_size: 0.2
+random_seed: 1234
+negative_ratio: 1.0
+gcn_hidden: 192
+gcn_out: 128
+gcn_layers: 3
+gcn_kernels: 3
+nmf_rank: 120
+nmf_iters: 1500
+attention_heads: 4
+mlp_hidden: 192
+dropout: 0.2
+cat_emb_dim: 32
+alpha_pool: 0.5
+edge_mask_ratio: 0.1
+node_feature_mask_ratio: 0.05
+mask_schedule: cosine
+epochs: 300
+lr: 0.0008
+weight_decay: 5e-05
+patience: 40
+batch_size: 0
+focal_gamma: 1.5
+label_smoothing: 0.03
+warmup_epochs: 8
+deterministic: 1
+sim_threshold: 0.3
